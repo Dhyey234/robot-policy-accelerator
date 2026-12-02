@@ -1,0 +1,89 @@
+{
+  "evidence": "closed_loop_kinematic_simulation",
+  "checkpoint_sha256": "f992727fbfdd1b23495bee042feddbf57968721971651c372face7dbf514b9d7",
+  "int8_sha256": "5e56a2f458d78782145ab01e9236bdf681b54b4c7b10c27ae0adf09be7edb716",
+  "test_split_sha256": "bf7e0614f0feaf78fba49c3248cdfa577ffc924b60c0c520b1187efc3a4a78cb",
+  "episodes": 300,
+  "success_rate": {
+    "fp32": 1.0,
+    "int8": 1.0,
+    "expert": 1.0
+  },
+  "degradation_percentage_points_fp32_minus_int8": 0.0,
+  "paired_outcomes": {
+    "fp32_True_int8_True": 300,
+    "fp32_True_int8_False": 0,
+    "fp32_False_int8_True": 0,
+    "fp32_False_int8_False": 0
+  },
+  "success_by_task": {
+    "0-0": {
+      "episodes": 66,
+      "fp32_successes": 66,
+      "int8_successes": 66
+    },
+    "0-1": {
+      "episodes": 87,
+      "fp32_successes": 87,
+      "int8_successes": 87
+    },
+    "1-0": {
+      "episodes": 74,
+      "fp32_successes": 74,
+      "int8_successes": 74
+    },
+    "1-1": {
+      "episodes": 73,
+      "fp32_successes": 73,
+      "int8_successes": 73
+    }
+  },
+  "terminal_reasons": {
+    "fp32": {
+      "placed": 300
+    },
+    "int8": {
+      "placed": 300
+    },
+    "expert": {
+      "placed": 300
+    }
+  },
+  "matched_action_samples": 3046,
+  "action_order": [
+    "dx",
+    "dy",
+    "gripper_score"
+  ],
+  "fp32_expert_rmse": [
+    0.018418140709400177,
+    0.019606396555900574,
+    0.044525161385536194
+  ],
+  "int8_expert_rmse": [
+    0.02753295563161373,
+    0.028573783114552498,
+    0.05926664173603058
+  ],
+  "fp32_int8_mae": [
+    0.015340480953454971,
+    0.017409902065992355,
+    0.029236624017357826
+  ],
+  "fp32_int8_max_abs": [
+    0.23923206329345703,
+    0.1549973487854004,
+    0.14195780456066132
+  ],
+  "gripper_sign_agreement": 0.9927774130006566,
+  "model": {
+    "parameter_count": 1699,
+    "int8_weights_bytes": 1632,
+    "int32_biases_bytes": 268,
+    "fp32_parameter_bytes": 6796,
+    "int8_parameter_bytes": 1900,
+    "runtime_int8_metadata_bytes": 11,
+    "fp32_checkpoint_file_bytes": 9481,
+    "int8_archive_file_bytes": 4154
+  }
+}

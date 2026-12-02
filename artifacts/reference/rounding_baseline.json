@@ -1,0 +1,177 @@
+{
+  "baseline_rtl_commit": "e996e8a",
+  "comparison": "Absolute-magnitude requantization before the signed-shift optimization.",
+  "differential_verification": {
+    "evidence": "behavioral_rtl_simulation",
+    "int8_sha256": "5e56a2f458d78782145ab01e9236bdf681b54b4c7b10c27ae0adf09be7edb716",
+    "test_fixture_sha256": "0d751597552e7831cbf5bfcd704253e4a00a49bbed70540de51e5ea648c9d680",
+    "verified_core": {
+      "weights.hex": "759090c3bbdc849d5f837f42ba9e23c179e4dcfec956c6d441f194d5ea43a8d1",
+      "biases.hex": "5d83759b4f8b073d2554cc13a481e91685f16fa89c203980d6112faae7149b58",
+      "policy_shifts.svh": "efd56a8fc0eabadc455f9c55e176e8df48d1a81fd647b05fd6ec3a0ba4751032",
+      "policy_accel.sv": "1b612b312801e8748b9a001d9e577122a59f56fa248f2dba6c34a3ea8994eb4d"
+    },
+    "held_out_vectors": 256,
+    "random_signed_byte_vectors": 256,
+    "corner_vectors": 5,
+    "total_vectors": 517,
+    "hidden_and_output_bytes_checked_per_vector": 67,
+    "bit_mismatches": 0,
+    "cycles_accept_to_valid": 484,
+    "cycles_between_accepts_no_stalls": 486,
+    "stalled_output_cycles_exercised": 1031,
+    "reset_scenarios": 3,
+    "simulator": "Icarus Verilog version 12.0 (stable) ()"
+  },
+  "hardware_estimate": {
+    "evidence": "post_route_tool_estimate",
+    "verified_core": {
+      "weights.hex": "759090c3bbdc849d5f837f42ba9e23c179e4dcfec956c6d441f194d5ea43a8d1",
+      "biases.hex": "5d83759b4f8b073d2554cc13a481e91685f16fa89c203980d6112faae7149b58",
+      "policy_shifts.svh": "efd56a8fc0eabadc455f9c55e176e8df48d1a81fd647b05fd6ec3a0ba4751032",
+      "policy_accel.sv": "1b612b312801e8748b9a001d9e577122a59f56fa248f2dba6c34a3ea8994eb4d"
+    },
+    "device": "LFE5U-25F CABGA381 speed grade 6",
+    "out_of_context": true,
+    "route_seed": 1,
+    "threads_max": 2,
+    "yosys": "Yosys 0.52 (git sha1 fee39a3284c90249e1d9684cf6944ffbbcbb8f90)",
+    "nextpnr": "\"nextpnr-ecp5\" -- Next Generation Place and Route (Version 0.9-3)",
+    "synthesis_cells_by_type": {
+      "CCU2C": 471,
+      "DP16KD": 1,
+      "L6MUX21": 37,
+      "LUT4": 1213,
+      "MULT18X18D": 4,
+      "PFUMX": 161,
+      "TRELLIS_FF": 956
+    },
+    "routed_utilization": {
+      "ALU54B": {
+        "available": 14,
+        "used": 0
+      },
+      "CLKDIVF": {
+        "available": 4,
+        "used": 0
+      },
+      "DCCA": {
+        "available": 56,
+        "used": 0
+      },
+      "DCSC": {
+        "available": 2,
+        "used": 0
+      },
+      "DCUA": {
+        "available": 1,
+        "used": 0
+      },
+      "DDRDLL": {
+        "available": 4,
+        "used": 0
+      },
+      "DLLDELD": {
+        "available": 8,
+        "used": 0
+      },
+      "DP16KD": {
+        "available": 56,
+        "used": 1
+      },
+      "DQSBUFM": {
+        "available": 8,
+        "used": 0
+      },
+      "DTR": {
+        "available": 1,
+        "used": 0
+      },
+      "ECLKBRIDGECS": {
+        "available": 2,
+        "used": 0
+      },
+      "ECLKSYNCB": {
+        "available": 10,
+        "used": 0
+      },
+      "EHXPLLL": {
+        "available": 2,
+        "used": 0
+      },
+      "EXTREFB": {
+        "available": 1,
+        "used": 0
+      },
+      "GSR": {
+        "available": 1,
+        "used": 0
+      },
+      "IOLOGIC": {
+        "available": 128,
+        "used": 0
+      },
+      "JTAGG": {
+        "available": 1,
+        "used": 0
+      },
+      "MULT18X18D": {
+        "available": 28,
+        "used": 4
+      },
+      "OSCG": {
+        "available": 1,
+        "used": 0
+      },
+      "PCSCLKDIV": {
+        "available": 2,
+        "used": 0
+      },
+      "SEDGA": {
+        "available": 1,
+        "used": 0
+      },
+      "SIOLOGIC": {
+        "available": 69,
+        "used": 0
+      },
+      "TRELLIS_COMB": {
+        "available": 24288,
+        "used": 2313
+      },
+      "TRELLIS_ECLKBUF": {
+        "available": 8,
+        "used": 0
+      },
+      "TRELLIS_FF": {
+        "available": 24288,
+        "used": 956
+      },
+      "TRELLIS_IO": {
+        "available": 197,
+        "used": 0
+      },
+      "TRELLIS_RAMW": {
+        "available": 3036,
+        "used": 0
+      },
+      "USRMCLK": {
+        "available": 1,
+        "used": 0
+      }
+    },
+    "clock_report_mhz": {
+      "clk": {
+        "achieved": 73.61060333251953,
+        "constraint": 50
+      }
+    },
+    "requested_clock_mhz": 50,
+    "estimated_fmax_mhz": 73.61060333251953,
+    "requested_clock_met": true,
+    "cycles_accept_to_valid": 484,
+    "estimated_core_latency_at_fmax_us": 6.575139695753309,
+    "estimated_core_latency_at_requested_clock_us_if_met": 9.68,
+    "timing_scope": "Routed internal core only. Omits package I/O, clock distribution, host link, encoding, and simulator."
+  }
+}

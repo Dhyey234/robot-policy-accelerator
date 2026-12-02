@@ -1,0 +1,148 @@
+{
+  "evidence": "measured_on_local_host",
+  "checkpoint_sha256": "f992727fbfdd1b23495bee042feddbf57968721971651c372face7dbf514b9d7",
+  "int8_sha256": "5e56a2f458d78782145ab01e9236bdf681b54b4c7b10c27ae0adf09be7edb716",
+  "test_split_sha256": "bf7e0614f0feaf78fba49c3248cdfa577ffc924b60c0c520b1187efc3a4a78cb",
+  "cpu": "11th Gen Intel(R) Core(TM) i7-11370H @ 3.30GHz",
+  "gpu": {
+    "status": "measured",
+    "name": "NVIDIA GeForce RTX 3050 Ti Laptop GPU",
+    "bytes_total": 4294508544,
+    "torch_cuda_version": "12.8",
+    "peak_cuda_allocated_bytes": 8665088,
+    "peak_cuda_reserved_bytes": 23068672,
+    "fixture_outputs_checked_per_precision": 128
+  },
+  "platform": "Linux-6.18.40.1-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+  "python": "3.14.4",
+  "numpy": "2.4.3",
+  "torch": "2.10.0+cu128",
+  "cpu_threads_max": 2,
+  "batch": 1,
+  "warmup_per_wall_stage": 100,
+  "shared_held_out_observations": 128,
+  "notes": {
+    "resident_input_to_output": "Pre-encoded input and weights are resident. CUDA wall time includes submission and device sync.",
+    "cuda_stream_events": "Elapsed default-stream event time, including any gaps between submissions. No host/device copies.",
+    "transfers": "Pageable one-way tensor copy, including allocation and synchronization. Size is 16 FP32 or INT8 input elements and 3 output elements.",
+    "observation_to_action": "Existing camera pixels through CPU preprocessing, host encoding, device copies where relevant, and host action. Excludes simulator rendering and stepping.",
+    "cpu_int8": "NumPy exact reference with integer casts, int32 matmul, and requantization.",
+    "cuda_int8": "Three Triton kernels, int8 operands converted to int32 for exact multiply and reduction. No tensor cores."
+  },
+  "timings": {
+    "rgb_to_features": {
+      "samples": 1000,
+      "median_us": 67.5,
+      "p95_us": 102.2,
+      "min_us": 60.5
+    },
+    "int8_host_input_encode": {
+      "samples": 1000,
+      "median_us": 4.9,
+      "p95_us": 5.3,
+      "min_us": 4.4
+    },
+    "int8_host_output_decode": {
+      "samples": 1000,
+      "median_us": 1.2,
+      "p95_us": 1.3,
+      "min_us": 1.1
+    },
+    "cpu_fp32_resident_input_to_output": {
+      "samples": 1000,
+      "median_us": 27.0,
+      "p95_us": 40.139999999999965,
+      "min_us": 26.3
+    },
+    "cpu_int8_resident_input_to_output": {
+      "samples": 1000,
+      "median_us": 30.5,
+      "p95_us": 43.4099999999999,
+      "min_us": 27.8
+    },
+    "cpu_fp32_observation_to_action": {
+      "samples": 1000,
+      "median_us": 132.4,
+      "p95_us": 238.51,
+      "min_us": 112.3
+    },
+    "cpu_int8_observation_to_action": {
+      "samples": 1000,
+      "median_us": 136.8,
+      "p95_us": 239.605,
+      "min_us": 106.6
+    },
+    "cuda_fp32_resident_input_to_output": {
+      "samples": 1000,
+      "median_us": 197.64999999999998,
+      "p95_us": 284.19499999999994,
+      "min_us": 156.6
+    },
+    "cuda_fp32_resident_stream_events": {
+      "samples": 1000,
+      "median_us": 28.672000393271446,
+      "p95_us": 29.69600073993206,
+      "min_us": 27.648000046610832
+    },
+    "cuda_fp32_host_to_device": {
+      "samples": 1000,
+      "median_us": 66.1,
+      "p95_us": 107.84499999999996,
+      "min_us": 48.5
+    },
+    "cuda_fp32_device_to_host": {
+      "samples": 1000,
+      "median_us": 63.4,
+      "p95_us": 78.6,
+      "min_us": 37.0
+    },
+    "cuda_fp32_cpu_tensor_roundtrip": {
+      "samples": 1000,
+      "median_us": 307.75,
+      "p95_us": 450.5049999999999,
+      "min_us": 265.1
+    },
+    "cuda_fp32_observation_to_action": {
+      "samples": 1000,
+      "median_us": 426.1,
+      "p95_us": 607.24,
+      "min_us": 372.6
+    },
+    "cuda_int8_resident_input_to_output": {
+      "samples": 1000,
+      "median_us": 122.69999999999999,
+      "p95_us": 213.805,
+      "min_us": 80.8
+    },
+    "cuda_int8_resident_stream_events": {
+      "samples": 1000,
+      "median_us": 12.28800043463707,
+      "p95_us": 12.28800043463707,
+      "min_us": 11.264000087976456
+    },
+    "cuda_int8_host_to_device": {
+      "samples": 1000,
+      "median_us": 77.9,
+      "p95_us": 117.705,
+      "min_us": 48.6
+    },
+    "cuda_int8_device_to_host": {
+      "samples": 1000,
+      "median_us": 62.9,
+      "p95_us": 82.64499999999995,
+      "min_us": 47.4
+    },
+    "cuda_int8_cpu_tensor_roundtrip": {
+      "samples": 1000,
+      "median_us": 265.45,
+      "p95_us": 394.51999999999987,
+      "min_us": 182.7
+    },
+    "cuda_int8_observation_to_action": {
+      "samples": 1000,
+      "median_us": 477.5,
+      "p95_us": 723.8199999999996,
+      "min_us": 337.8
+    }
+  }
+}

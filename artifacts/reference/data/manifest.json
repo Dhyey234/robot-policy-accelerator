@@ -1,0 +1,26 @@
+{
+  "train": {
+    "episode_start": 1000,
+    "episode_end_inclusive": 3199,
+    "samples": 22667,
+    "sha256": "19b93266c37a2eac03fade6f04dfecde42621a1443b736c4459e652051d48837"
+  },
+  "validation": {
+    "episode_start": 10000,
+    "episode_end_inclusive": 10249,
+    "samples": 2498,
+    "sha256": "3d9664664e42c58cbc7bd3f78840ee89880455b380842fb2b0775f35ee04031d"
+  },
+  "calibration": {
+    "episode_start": 20000,
+    "episode_end_inclusive": 20159,
+    "samples": 1631,
+    "sha256": "c161718203f29626561cfc52a8a369a6d01e8de8463d7a997f1775375f0cec94"
+  },
+  "test": {
+    "episode_start": 30000,
+    "episode_end_inclusive": 30299,
+    "samples": 3046,
+    "sha256": "bf7e0614f0feaf78fba49c3248cdfa577ffc924b60c0c520b1187efc3a4a78cb"
+  }
+}
